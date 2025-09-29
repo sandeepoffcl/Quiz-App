@@ -1,0 +1,99 @@
+.container{
+    width: 650px;
+    justify-content: center;
+    gap: 20px;
+    padding:40px 50px;
+    margin-top: 80px;
+    background: white;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+.container hr{
+    border: 2px solid #686868;
+}
+.container ul li{
+    border: 2px solid #686868;
+    border-radius: 7px;
+    padding: 5px 10px;
+    text-decoration: none;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    height:50px;
+    font-size: 24px;
+    font-weight: 300;
+    cursor: pointer;
+    font-weight: 500;
+}
+.container button{
+    width:150px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(97, 194, 255);
+    color:white;
+    font-size: 24px;
+    margin: auto;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.container .index{
+    margin: auto;
+    font-size: 20px;
+    font-weight: 500;
+}
+.container .correct{
+    background:rgb(176, 255, 176) ;
+    border-color: rgb(49, 140, 49);
+}
+.container .wrong{
+    background:rgb(255, 164, 164) ;
+    border-color: rgb(247, 59, 59);
+}
+/* .container .option1{
+    transition: 0.5sms;
+}
+.container .option2{
+    transition: 0.5s;
+}
+.container .option3{
+    transition: 0.5s;
+}
+.container .option4{
+    transition: 0.5s;
+} */
+
+.container .Name{
+    font-size: 20px;
+    border: 2px solid #686868;
+    border-radius: 5px;
+    padding: 5px 5px;
+    width:300px;
+    margin-bottom: -10px;
+}
+.container .Age{
+    font-size: 20px;
+    border: 2px solid #686868;
+    border-radius: 5px;
+    padding: 5px 5px;
+    width:300px;
+    margin-left: 17px;
+}
+.container .name{
+    font-size: 20px;
+    font-weight:600;
+}
+.container .age{
+    font-size: 20px;
+    font-weight: 600;
+}
+.container .registeredname{
+    font-size: 20px;
+    font-weight: 600;
+}
+.container button:hover{
+    font-size: 27px;
+    background: rgb(37, 172, 255);
+}
